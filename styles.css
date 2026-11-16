@@ -512,6 +512,13 @@ li + li {
   font-size: 0.9rem;
 }
 
+.footer .trademark-note {
+  max-width: 640px;
+  margin-top: 8px;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
 @media (max-width: 920px) {
   .hero,
   .intro-grid,
